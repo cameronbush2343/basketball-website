@@ -1,0 +1,23 @@
+
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+.card-img-top {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    object-position: top;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+img {
+    text-align: center;
+}
+
+
+    
